@@ -48,14 +48,12 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Animate numbers for stats (Optional/Bonus)
 const statNumbers = document.querySelectorAll('.stat-number, .cp-stat-box .count');
 
 const animateNumbers = (entries, observer) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             const target = entry.target;
-            // A simple pop animation class能be added here if defined in CSS
             target.style.opacity = 1;
             target.style.transform = 'translateY(0)';
             observer.unobserve(target);
@@ -75,7 +73,6 @@ statNumbers.forEach(num => {
     numberObserver.observe(num);
 });
 
-// Reveal Elements on Scroll
 const revealElements = document.querySelectorAll('.glass-card, .section-title, .hero-content');
 
 const revealOnScroll = (entries, observer) => {
@@ -125,7 +122,7 @@ window.addEventListener('resize', () => {
 const points = [];
 const config = {
     trailLength: 20, // Duration of trail
-    color: '236, 72, 153', // Neon Pink
+    color: '0, 242, 254', // Electric Cyan
     size: 15 // Starting thickness
 };
 
